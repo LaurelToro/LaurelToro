@@ -1,6 +1,6 @@
 # Hi 👋, I'm Toro Hertz
 
-### A passionate C# developer
+### A passionate developer
 
  I'm currently working on **improving my programming skills**
 
