@@ -2,13 +2,13 @@
 
 ### A passionate C# developer
 
-- 🔭 I'm currently working on **improving my programming skills**
+ I'm currently working on **improving my programming skills**
 
-- 🌱 I'm currently learning **a mix of C# and PHP** and whatever else I find interesting 
+ I'm currently learning **a mix of C# and PHP** and whatever else I find interesting 
 
-- 💬 Ask me about **SQL and web-development**, I might not have all the answers but I can always try!
+ Ask me about **SQL and web-development**, I might not have all the answers but I can always try!
 
-- 📫 How to reach me **33430@edu.sde.dk**
+ How to reach me **33430@edu.sde.dk**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
