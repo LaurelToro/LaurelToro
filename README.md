@@ -33,5 +33,5 @@ You can reach me at **33430@edu.sde.dk**
 </table>
 
 <p align="center">
-  <img src="./metrics.plugin.isocalendar.svg" alt="Isometric GitHub commit calendar for LaurelToro" width="100%" />
+  <img src="./metrics.plugin.isocalendar.fullyear.svg" alt="Isometric GitHub commit calendar for LaurelToro" width="100%" />
 </p>
