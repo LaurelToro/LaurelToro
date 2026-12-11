@@ -6,8 +6,6 @@ I'm currently trying to get better at C#, PHP, and UI!
 
 Ask me about SQL and web-development, I might not have all the answers but I can always try!
 
-You can reach me at **33430@edu.sde.dk**
-
 <table>
   <tr>
     <td valign="top" width="50%">
